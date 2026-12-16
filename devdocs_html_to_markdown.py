@@ -7,7 +7,7 @@
 
 # HTML to Markdown Conversion Tool for DevDocs.
 # Base on https://github.com/youssef-tharwat/devdocs-crawler.
-# Authors: DeepSeek🧙‍♂️, scillidan🤡
+# Authors: DeepSeek🧙, scillidan🤡
 # Usage: uv run file.py <input_dirname> [--output OUTPUT_DIR]
 # Default output: _output/<input_dirname>
 
