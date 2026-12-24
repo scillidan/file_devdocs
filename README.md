@@ -33,4 +33,3 @@ Modify the default value in `.github/workflows/releases.yml`:
 Each run creates a GitHub Release with:
 - `devdocs-docs-all.txt` - All available documents list
 - `devdocs-docs-user-html.zip` - HTML format
-- `devdocs-docs-user-md.zip` - Markdown format (if converted)
